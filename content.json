@@ -41,6 +41,7 @@
     "Nano Banana",
     "GPT 2",
     "Higgsfield",
+    "Seedream",
     "Magnific",
     "ElevenLabs",
     "CapCut",
@@ -255,17 +256,17 @@
       ]
     },
     {
-      "title": "ADAM Pre-Workout Social AD",
-      "caption": "Social Media · Fitness Industry · Video Generation",
+      "title": "Jetour T2 UAE Commercial Ad",
+      "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
       "orientation": "landscape",
-      "cover": "",
+      "cover": "/images/Jetour_T2_YouTube_thumbnail.jpg",
       "media": [
         {
           "image": "",
           "video": "",
-          "embed": "https://youtu.be/Xydut7bbol4"
+          "embed": "https://youtu.be/QL6i6RL9WmM"
         }
       ]
     },
