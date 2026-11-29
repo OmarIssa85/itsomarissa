@@ -49,6 +49,21 @@
   ],
   "projects": [
     {
+      "title": "Jetour T2 Spec AD",
+      "caption": "Digital Media · Automotive Industry · Video Generation",
+      "category": "video",
+      "span": "c-12",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://www.youtube.com/watch?v=QL6i6RL9WmM"
+        }
+      ]
+    },
+    {
       "title": "FRIO Sparkling Water Spec AD",
       "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
