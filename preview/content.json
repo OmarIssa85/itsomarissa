@@ -1,0 +1,662 @@
+{
+  "brand": "itsomarissa",
+  "hero": {
+    "image": "/images/hero-power.jpg",
+    "intro": "I am Omar Issa",
+    "roles": [
+      "AI Creative",
+      "Director",
+      "Visual Artist"
+    ],
+    "taglineHTML": "Directing worlds into<br><span class=\"accent\">motion</span> &amp; <span class=\"accent\">light</span>.",
+    "subHTML": "I craft Films, Campaigns, Video ADs and Imagery powered by Generative AI, from first frame to final grade.",
+    "availability": "Available for new projects",
+    "primaryCta": "View the work",
+    "secondaryCta": "Start a project",
+    "title": "AI FILMS AND ADS FOR BRANDS",
+    "subtitle": "Directed by a human.",
+    "video": "",
+    "name": "Omar Issa · Dubai"
+  },
+  "whatIDo": {
+    "label": "What I do",
+    "line": "I make films, ads and images with AI. Brands get the speed of AI, with a director's eye on every frame.",
+    "audienceLabel": "Who I work with",
+    "audience": [
+      "Brands",
+      "Agencies",
+      "Real Estate",
+      "Food & Beverage",
+      "Beauty & Fashion",
+      "Automotive",
+      "Government"
+    ]
+  },
+  "nav": [
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    },
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    }
+  ],
+  "tools": [
+    "Seedance",
+    "Kling",
+    "Veo",
+    "Midjourney",
+    "Nano Banana",
+    "GPT 2",
+    "Higgsfield",
+    "Seedream",
+    "Magnific",
+    "ElevenLabs",
+    "CapCut",
+    "Adobe Creative Suite"
+  ],
+  "projects": [
+    {
+      "title": "Jetour T2 Spec AD",
+      "caption": "Digital Media · Automotive Industry · Video Generation",
+      "category": "video",
+      "span": "c-12",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://www.youtube.com/watch?v=QL6i6RL9WmM"
+        }
+      ]
+    },
+    {
+      "title": "FRIO Sparkling Water Spec AD",
+      "caption": "Digital Media · F&B Industry · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/ILKokddGAzE"
+        }
+      ]
+    },
+    {
+      "title": "Emirates Airlines Spec AD",
+      "caption": "Digital · Aviation industry · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "/images/hf_20260909_132035_8ee0de93-ea86-474b-90cd-4563a9b25977.png",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/gCtbGJzg8z8"
+        }
+      ]
+    },
+    {
+      "title": "Luggage Brand Socials",
+      "caption": "Social Media · Product · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/magnific_young-adult-genderneutral_MXPJPEkDCm copy.jpg",
+      "media": [],
+      "gallery": [
+        "/images/magnific_androgynous-young-adult-2_dI64yhHXSL copy.jpg",
+        "/images/magnific_fullbody-street-shot-at-g_DB4O1PGpcl copy.jpg",
+        "/images/magnific_night-motionblur-street-s_Xti9PsUBfo copy.jpg",
+        "/images/magnific_street-boardwalk-fullbody_TeOwOgPVNR copy.jpg",
+        "/images/magnific_studio-fullshot-female-mo_Xti9ir1Bfo copy.jpg",
+        "/images/magnific_studio-seated-threequarte_xgIBdIhjfW copy.jpg",
+        "/images/magnific_sunlit-airport-terminal-l_iA15oCW3uK copy.jpg",
+        "/images/magnific_taxi-interior-candid-thro_TeOwOrUVNR copy.jpg",
+        "/images/magnific_trainplatform-waiting-sce_aQYGyuTfSh copy.jpg"
+      ]
+    },
+    {
+      "title": "Gucci Lipstick",
+      "caption": "Social Media · Beauty Industry · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/p1eP4cK7TXY?feature=share"
+        }
+      ]
+    },
+    {
+      "title": "Barakat Socials Spec AD",
+      "caption": "Social Media · F&B Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/barakat-2.jpg",
+      "media": [],
+      "gallery": [
+        "/images/barakat-1.jpg",
+        "/images/barakat-2.jpg",
+        "/images/barakat-3.jpg",
+        "/images/barakat-4.jpg",
+        "/images/barakat-5.jpg",
+        "/images/barakat-6.jpg",
+        "/images/barakat-7.jpg",
+        "/images/barakat-8.jpg",
+        "/images/barakat-9.jpg",
+        "/images/barakat-10.jpg",
+        "/images/barakat-11.jpg"
+      ]
+    },
+    {
+      "title": "AI Video for a Property Listing",
+      "caption": "Digital · Real Estate · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "/images/youtube-thumbnail-RE.png",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/WLxC07I2g7M"
+        }
+      ]
+    },
+    {
+      "title": "On Running Shoes Spec AD",
+      "caption": "Digital Media · Fashion Industry · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/ZPZZHkcKnkI"
+        }
+      ]
+    },
+    {
+      "title": "Hoover Ad",
+      "caption": "Cinematic · Product · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/nTVvmtEJvR0"
+        }
+      ]
+    },
+    {
+      "title": "Ferarri Spec AD",
+      "caption": "Cinematic · Product · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/K9AEsnINT3o"
+        }
+      ]
+    },
+    {
+      "title": "XXL Drink AI Social AD",
+      "caption": "Social Media · F&B Industry · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/YWLsisEeM3w"
+        }
+      ]
+    },
+    {
+      "title": "Adidas Padel Racket Spec AD",
+      "caption": "Social Media · Fitness Industry · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/xB1YtDv_yTE?feature=share"
+        }
+      ]
+    },
+    {
+      "title": "ISSA Perfume Social AD",
+      "caption": "World Building · Product · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/VNh7aW2XoPM?feature=share"
+        }
+      ]
+    },
+    {
+      "title": "SquatWolf Spec AD",
+      "caption": "Cinematic · Product · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/xqNPkuPJhIA"
+        }
+      ]
+    },
+    {
+      "title": "Jetour T2 UAE Commercial Ad",
+      "caption": "Cinematic · Product · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "/images/Jetour_T2_YouTube_thumbnail.jpg",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/QL6i6RL9WmM"
+        }
+      ]
+    },
+    {
+      "title": "FRIO Drink Socials",
+      "caption": "Social Media · F&B Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/hf_20260906_080119_ec76fc23-db12-419e-8ca9-b1928f196a97.png",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/HVu7HCMnIOo"
+        }
+      ],
+      "gallery": [
+        "/images/hf_20260906_075910_9bdabc88-0ec0-4670-bfa6-80995631ffc3.png",
+        "/images/hf_20260906_080119_ec76fc23-db12-419e-8ca9-b1928f196a97.png",
+        "/images/hf_20260906_081132_80ef8b53-6386-4199-bc0d-261ff979eb72.png",
+        "/images/magnific_ultrarealistic-premium-sp_2934728439 (1) 2 copy.jpg",
+        "/images/magnific_use-the-exact-frio-sparkl_2934896239 2 copy.jpg",
+        "/images/magnific_use-the-exact-frio-sparkl_2934940779 copy.jpg",
+        "/images/magnific_use-the-exact-frio-sparkl_2934941134 2 copy.jpg",
+        "/images/magnific_use-the-exact-frio-sparkl_2934942299 2 copy.jpg",
+        "/images/magnific_use-the-exact-uploaded-fr_2934756295 (1) copy.jpg"
+      ]
+    },
+    {
+      "title": "Joe & The Juice Spec Socials",
+      "caption": "Social Media · F&B Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/joe-juice-1.jpg",
+      "media": [],
+      "gallery": [
+        "/images/joe-juice-1.jpg",
+        "/images/joe-juice-2.jpg",
+        "/images/joe-juice-3.jpg",
+        "/images/joe-juice-4.jpg",
+        "/images/joe-juice-5.jpg",
+        "/images/celcius-6.jpg"
+      ]
+    },
+    {
+      "title": "Louis Vuitton Spec AD",
+      "caption": "Social Media · Fashion Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/louis-vuitton-1.jpg",
+      "media": [],
+      "gallery": [
+        "/images/louis-vuitton-2.jpg",
+        "/images/louis-vuitton-3.jpg",
+        "/images/louis-vuitton-4.jpg",
+        "/images/louis-vuitton-5.jpg",
+        "/images/louis-vuitton-6.jpg",
+        "/images/louis-vuitton-1.jpg",
+        "/images/louis-vuitton-7.jpg",
+        "/images/louis-vuitton-8.jpg",
+        "/images/louis-vuitton-9.jpg",
+        "/images/louis-vuitton-10.jpg",
+        "/images/louis-vuitton-11.jpg",
+        "/images/louis-vuitton-12.jpg",
+        "/images/louis-vuitton-13.jpg",
+        "/images/louis-vuitton-14.jpg"
+      ]
+    },
+    {
+      "title": "Barakat Bites Spec AD",
+      "caption": "Digital Media · F&B Industry · Video Generation",
+      "category": "video",
+      "span": "c-12",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/hlr7XjG__WI"
+        }
+      ]
+    },
+    {
+      "title": "Fathers Day Video",
+      "caption": "Cinematic  · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/mn5p0L1MWhc"
+        }
+      ]
+    },
+    {
+      "title": "One Sky | AI Music Film",
+      "caption": "AI Music Film · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "/images/hf_20260803_160357_6bb2a710-497c-490c-bb24-c081365cb999.png",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/5d6hXWjI3eE"
+        }
+      ]
+    },
+    {
+      "title": "Dior Addict Perfume",
+      "caption": "Digital Media · Beauty Industry · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/HS1-fXY8Gro"
+        }
+      ]
+    },
+    {
+      "title": "NETFLIX Style Documentary",
+      "caption": "Documentary  · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/HVu7HCMnIOo"
+        }
+      ]
+    },
+    {
+      "title": "Fashion Socials",
+      "caption": "Social Media · Fashion Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/freepik_ugc-style-vacationdiary-c_2772629884 copy.jpg",
+      "media": [],
+      "gallery": [
+        "/images/freepik_commercial-movement-hero-_2772628782 copy.jpg",
+        "/images/freepik_goldenhour-mediterranean-_2771278637 copy.jpg",
+        "/images/freepik_lifestyle-3-photorealisti_2772338076 copy.jpg",
+        "/images/freepik_lifestyle-cliffside-coast_2772624281 copy.jpg",
+        "/images/freepik_lifestyle-lush-tropical-g_2772624751 copy.jpg",
+        "/images/freepik_lifestyle-moroccan-riad-c_2772623880 copy.jpg",
+        "/images/freepik_motion-editorial-model-wa_2772640834 copy.jpg",
+        "/images/freepik_threequarter-intimate-edi_2772639530 copy.jpg",
+        "/images/freepik_ugc-style-2-photorealisti_2772344536 copy.jpg",
+        "/images/freepik_ugc-style-3-photorealisti_2772344904 copy.jpg",
+        "/images/freepik_ugc-style-5-photorealisti_2772345464 copy.jpg",
+        "/images/freepik_ugc-style-market-morning-_2772630705 copy.jpg"
+      ]
+    },
+    {
+      "title": "Ajmal Perfume Spec AD",
+      "caption": "Product · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/HnzPhcEHNBs"
+        }
+      ]
+    },
+    {
+      "title": "Celcius Socials",
+      "caption": "Social Media · F&B Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/celcius-1.jpg",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/QgyBU3KtE0M"
+        }
+      ],
+      "gallery": [
+        "/images/celcius-2.jpg",
+        "/images/celcius-1.jpg",
+        "/images/celcius-3.jpg",
+        "/images/celcius-4.jpg",
+        "/images/celcius-5.jpg",
+        "/images/celcius-6.jpg"
+      ]
+    },
+    {
+      "title": "Corvette Social Spec AD",
+      "caption": "Product · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/QgyBU3KtE0M"
+        }
+      ]
+    },
+    {
+      "title": "Fashion Dresses",
+      "caption": "Social Media · Fashion Industry · Image Generation",
+      "category": "image",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "/images/fashion-dresses-1.jpg",
+      "media": [],
+      "gallery": [
+        "/images/fashion-dresses-2.jpg",
+        "/images/fashion-dresses-1.jpg",
+        "/images/fashion-dresses-3.jpg",
+        "/images/fashion-dresses-4.jpg",
+        "/images/fashion-dresses-5.jpg",
+        "/images/fashion-dresses-6.jpg",
+        "/images/fashion-dresses-7.jpg",
+        "/images/fashion-dresses-8.jpg",
+        "/images/fashion-dresses-9.jpg",
+        "/images/fashion-dresses-10.jpg",
+        "/images/fashion-dresses-11.jpg",
+        "/images/fashion-dresses-12.jpg",
+        "/images/fashion-dresses-13.jpg",
+        "/images/fashion-dresses-14.jpg",
+        "/images/fashion-dresses-15.jpg",
+        "/images/fashion-dresses-16.jpg"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "num": "01",
+      "icon": "video",
+      "accent": "clay",
+      "title": "AI Video Production",
+      "desc": "Concept-to-delivery generative films, ads, and socials with sound design and grade.",
+      "points": [
+        "Commercials & brand films",
+        "Short-form / social cutdowns"
+      ]
+    },
+    {
+      "num": "02",
+      "icon": "image",
+      "accent": "green",
+      "title": "Image & Art Direction",
+      "desc": "Series-consistent stills for campaigns, editorial, product, and concept exploration.",
+      "points": [
+        "Campaign key art",
+        "Product & lifestyle",
+        "Character & world design"
+      ]
+    },
+    {
+      "num": "03",
+      "icon": "direction",
+      "accent": "blue",
+      "title": "Creative Direction",
+      "desc": "Campaign strategy, prompt systems, and pipelines for teams bringing AI into their workflow.",
+      "points": [
+        "Concept & moodboards",
+        "Prompt / style systems",
+        "Workshops & consulting"
+      ]
+    },
+    {
+      "num": "04",
+      "icon": "direction",
+      "accent": "clay",
+      "title": "AI Consultation & Workshops",
+      "desc": "Hands-on training and strategy to help your team adopt generative AI, from tool selection to production-ready workflows.",
+      "points": [
+        "Team training & workshops",
+        "Tool & workflow setup",
+        "Prompt / style systems"
+      ]
+    }
+  ],
+  "about": {
+    "portrait": "/images/hf_20260726_123808_ab9055ad-b0d7-4bc5-9e74-7889cc94fa8f.jpg",
+    "portraitLabel": "",
+    "lead": "I'm Omar Issa, an AI creative working at the seam of art direction and generative technology.",
+    "paragraphs": [
+      "My work starts with a feeling and a frame, then uses whatever model gets there, Midjourney, Seedance, Kling, Nano Banana and the rest, as a brush, not a crutch. The result is imagery and film that feels authored, not auto-generated: intentional light, consistent characters, and a point of view."
+    ],
+    "stats": [
+      {
+        "n": "70+",
+        "l": "Pieces shipped"
+      },
+      {
+        "n": "20+",
+        "l": "Brands & clients"
+      },
+      {
+        "n": "2",
+        "l": "Years directing"
+      }
+    ],
+    "cta": "Work with me"
+  },
+  "contact": {
+    "email": "omar@itsomarissa.com",
+    "socials": {
+      "instagram": "https://instagram.com/itsomarissa",
+      "tiktok": "",
+      "youtube": "",
+      "linkedin": "https://www.linkedin.com/in/itsomarissa/",
+      "behance": "",
+      "whatsapp": "+971544861515"
+    },
+    "calendly": "",
+    "bookText": "Pick a time that suits you. A short call, free.",
+    "whatsappMessage": "Hi Omar, I'd like to talk about a project."
+  },
+  "sections": {
+    "work": {
+      "eyebrow": "Selected work",
+      "titleHTML": "Projects",
+      "desc": "Films, ads and image campaigns. Click any project to watch it or open the gallery."
+    },
+    "services": {
+      "eyebrow": "Services",
+      "titleHTML": "How we can<br>work together.",
+      "desc": "Flexible engagements, from a single hero asset to a full multi-format campaign, plus creative direction for teams adopting AI."
+    },
+    "about": {
+      "eyebrow": "About",
+      "titleHTML": "Ideas first.<br>Tools second.",
+      "desc": ""
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "titleHTML": "Let's make something worth watching.",
+      "desc": "Tell me about your project, a campaign, a film or a single hero image. Book a call, or message me directly."
+    }
+  },
+  "footerLeft": "© 2026 itsomarissa, AI Creative",
+  "footerMid": "Designed in the studio, generated with intent."
+}
