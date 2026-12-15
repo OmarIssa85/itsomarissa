@@ -15,8 +15,9 @@
     "secondaryCta": "Start a project",
     "title": "AI FILMS AND ADS FOR BRANDS",
     "subtitle": "Directed by a human.",
-    "video": "",
-    "name": "Omar Issa · Dubai"
+    "video": "/videos/hero-sizzle.mp4",
+    "name": "Omar Issa · Dubai",
+    "poster": "/images/hero-sizzle-poster.jpg"
   },
   "whatIDo": {
     "label": "What I do",
@@ -77,7 +78,7 @@
   ],
   "projects": [
     {
-      "title": "Jetour T2 Spec AD",
+      "title": "Jetour T2 Spec",
       "caption": "Digital Media · Automotive Industry · Video Generation",
       "category": "video",
       "span": "c-12",
@@ -92,7 +93,7 @@
       ]
     },
     {
-      "title": "FRIO Sparkling Water Spec AD",
+      "title": "FRIO Sparkling Water Spec",
       "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -107,7 +108,7 @@
       ]
     },
     {
-      "title": "Emirates Airlines Spec AD",
+      "title": "Emirates Airlines Spec",
       "caption": "Digital · Aviation industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -157,7 +158,7 @@
       ]
     },
     {
-      "title": "Barakat Socials Spec AD",
+      "title": "Barakat Socials Spec",
       "caption": "Social Media · F&B Industry · Image Generation",
       "category": "image",
       "span": "c-4",
@@ -194,7 +195,7 @@
       ]
     },
     {
-      "title": "On Running Shoes Spec AD",
+      "title": "On Running Shoes Spec",
       "caption": "Digital Media · Fashion Industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -209,7 +210,7 @@
       ]
     },
     {
-      "title": "Hoover Ad",
+      "title": "Hoover",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -224,7 +225,7 @@
       ]
     },
     {
-      "title": "Ferarri Spec AD",
+      "title": "Ferrari Spec",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -239,7 +240,7 @@
       ]
     },
     {
-      "title": "XXL Drink AI Social AD",
+      "title": "XXL Drink AI Social",
       "caption": "Social Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -254,7 +255,7 @@
       ]
     },
     {
-      "title": "Adidas Padel Racket Spec AD",
+      "title": "Adidas Padel Racket Spec",
       "caption": "Social Media · Fitness Industry · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -269,7 +270,7 @@
       ]
     },
     {
-      "title": "ISSA Perfume Social AD",
+      "title": "ISSA Perfume Social",
       "caption": "World Building · Product · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -284,7 +285,7 @@
       ]
     },
     {
-      "title": "SquatWolf Spec AD",
+      "title": "SquatWolf Spec",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -299,7 +300,7 @@
       ]
     },
     {
-      "title": "Jetour T2 UAE Commercial Ad",
+      "title": "Jetour T2 UAE Commercial",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -357,7 +358,7 @@
       ]
     },
     {
-      "title": "Louis Vuitton Spec AD",
+      "title": "Louis Vuitton Spec",
       "caption": "Social Media · Fashion Industry · Image Generation",
       "category": "image",
       "span": "c-4",
@@ -382,7 +383,7 @@
       ]
     },
     {
-      "title": "Barakat Bites Spec AD",
+      "title": "Barakat Bites Spec",
       "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-12",
@@ -480,7 +481,7 @@
       ]
     },
     {
-      "title": "Ajmal Perfume Spec AD",
+      "title": "Ajmal Perfume Spec",
       "caption": "Product · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -518,7 +519,7 @@
       ]
     },
     {
-      "title": "Corvette Social Spec AD",
+      "title": "Corvette Social Spec",
       "caption": "Product · Video Generation",
       "category": "video",
       "span": "c-4",

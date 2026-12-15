@@ -523,7 +523,9 @@ function run(C){
   /* ---------- hero ---------- */
   var hm=$("heroMedia");
   if(hero.video){
-    hm.innerHTML='<video autoplay muted loop playsinline preload="auto"'+(hero.image?' poster="'+esc(hero.image)+'"':'')+'><source src="'+esc(hero.video)+'" type="video/mp4"></video>';
+    var poster=hero.poster||hero.image;
+    hm.innerHTML='<video autoplay muted loop playsinline preload="auto"'+(poster?' poster="'+esc(poster)+'"':'')+'><source src="'+esc(hero.video)+'" type="video/mp4"></video>';
+    $("heroName").style.visibility="hidden";
   }else if(hero.image){
     hm.innerHTML='<img src="'+esc(hero.image)+'" alt="" fetchpriority="high">';
   }
