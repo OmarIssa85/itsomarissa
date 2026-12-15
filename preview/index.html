@@ -210,7 +210,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
 .mq-row span:hover{color:var(--teal);-webkit-text-stroke-color:var(--teal)}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<div class="mq" aria-label="AI tools I work with">
+<div class="mq" aria-label="AI tools and services">
   <div class="mq-row" id="mq1"></div>
   <div class="mq-row rev" id="mq2"></div>
 </div>
@@ -265,7 +265,6 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
         <p class="label rv" id="workLabel">Selected work</p>
         <h2 class="words" id="workTitle">Projects</h2>
       </div>
-      <p class="rv" id="workDesc"></p>
     </div>
     <div class="grid" id="grid"></div>
     <div class="more" id="moreWrap" hidden><button class="btn btn-line" id="more" type="button"></button></div>
@@ -276,7 +275,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
 <style>
 .contact{padding:clamp(40px,6vw,80px) 0 clamp(80px,11vw,150px)}
 .cbox{position:relative;overflow:hidden;border-radius:clamp(20px,3vw,36px);padding:clamp(34px,6vw,90px);background:var(--bg2);border:1px solid var(--line);isolation:isolate}
-.cbox .glow{position:absolute;z-index:-1;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(126,203,212,.35),transparent 65%);left:var(--gx,70%);top:var(--gy,0%);transform:translate(-50%,-50%);transition:left .6s var(--ease),top .6s var(--ease);pointer-events:none}
+.cbox .glow{position:absolute;z-index:-1;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle,rgba(126,203,212,.35),transparent 65%);left:var(--gx,70%);top:var(--gy,0%);transform:translate(-50%,-50%);transition:left .6s var(--ease),top .6s var(--ease);pointer-events:none}
 .cbox h2{margin:18px 0 0;font-size:clamp(2.3rem,6vw,5.6rem);font-weight:800;line-height:.95;letter-spacing:-.04em;text-transform:uppercase;max-width:14ch}
 .cbox>p{margin:22px 0 0;max-width:46ch;color:var(--ink2);font-size:1.05rem}
 .opts{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:clamp(34px,5vw,56px)}
@@ -543,7 +542,8 @@ function run(C){
   /* ---------- marquee ---------- */
   var tools=(C.tools||[]).map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
   $("mq1").innerHTML=tools+tools;
-  var rev=(C.tools||[]).slice().reverse().map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
+  var kw=(C.keywords&&C.keywords.length)?C.keywords:(C.tools||[]).slice().reverse();
+  var rev=kw.map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
   $("mq2").innerHTML=rev+rev;
 
   /* ---------- section headers ---------- */
@@ -612,7 +612,6 @@ function run(C){
     if(shown<P.length){mw.hidden=false;$("more").textContent="Show all "+P.length+" projects"}else mw.hidden=true;
   }
   $("more").onclick=function(){addTiles(P.length)};
-  var wt=$("workTitle");if(wt&&P.length)wt.insertAdjacentHTML("beforeend",'<span class="count">('+P.length+')</span>');
 
   /* hover previews: films play muted, galleries flip through images */
   function hoverPreview(a,p){
