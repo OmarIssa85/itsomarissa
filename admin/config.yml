@@ -28,6 +28,7 @@ collections:
               - { name: subtitle, label: "Line under the title (e.g. Directed by a human.)", widget: string }
               - { name: video, label: "Background video (MP4, short loop, under 10 MB)", widget: file, required: false, media_folder: "/videos", public_folder: "/videos" }
               - { name: image, label: "Background image (shows while the video loads, or if there's no video)", widget: image, required: false }
+              - { name: videoMobile, label: "Phone version of the video (smaller MP4, optional)", widget: file, required: false, media_folder: "/videos", public_folder: "/videos" }
               - { name: poster, label: "Video still (shows for a second while the video loads)", widget: image, required: false }
               - { name: name, label: "Small text bottom left (e.g. Omar Issa · Dubai)", widget: string, required: false }
               - { name: availability, label: Availability line (bottom right), widget: string, required: false }

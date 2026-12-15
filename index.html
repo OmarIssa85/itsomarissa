@@ -135,6 +135,8 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
 .hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center;isolation:isolate}
 .hero-media{position:absolute;inset:-4%;z-index:-2;will-change:transform}
 .hero-media img,.hero-media video{width:100%;height:100%;object-fit:cover}
+.hero-media video{pointer-events:none}
+.hero-media video::-webkit-media-controls,.hero-media video::-webkit-media-controls-start-playback-button,.hero-media video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
 .hero-media img{animation:kb 22s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
@@ -523,7 +525,19 @@ function run(C){
   var hm=$("heroMedia");
   if(hero.video){
     var poster=hero.poster||hero.image;
-    hm.innerHTML='<video autoplay muted loop playsinline preload="auto"'+(poster?' poster="'+esc(poster)+'"':'')+'><source src="'+esc(hero.video)+'" type="video/mp4"></video>';
+    var small=innerWidth<820&&hero.videoMobile;
+    var hv=document.createElement("video");
+    hv.muted=true;hv.defaultMuted=true;hv.loop=true;hv.autoplay=true;hv.playsInline=true;hv.preload="auto";
+    hv.setAttribute("muted","");hv.setAttribute("playsinline","");hv.setAttribute("webkit-playsinline","");hv.setAttribute("autoplay","");
+    hv.disablePictureInPicture=true;hv.setAttribute("disableremoteplayback","");
+    if(poster)hv.poster=poster;
+    hv.src=small?hero.videoMobile:hero.video;
+    hm.innerHTML="";hm.appendChild(hv);
+    var tryPlay=function(){var pr=hv.play();if(pr&&pr.catch)pr.catch(function(){})};
+    tryPlay();hv.addEventListener("canplay",tryPlay,{once:true});
+    /* some phones (e.g. iPhone Low Power Mode) block autoplay until the first touch or scroll */
+    ["touchstart","scroll","click"].forEach(function(ev){addEventListener(ev,function(){if(hv.paused)tryPlay()},{once:true,passive:true})});
+    document.addEventListener("visibilitychange",function(){if(!document.hidden&&hv.paused)tryPlay()});
     $("heroName").style.visibility="hidden";
   }else if(hero.image){
     hm.innerHTML='<img src="'+esc(hero.image)+'" alt="" fetchpriority="high">';

@@ -17,7 +17,8 @@
     "subtitle": "Directed by a human.",
     "video": "videos/hero-sizzle.mp4",
     "name": "Omar Issa · Dubai",
-    "poster": "images/hero-sizzle-poster.jpg"
+    "poster": "images/hero-sizzle-poster.jpg",
+    "videoMobile": "videos/hero-sizzle-mobile.mp4"
   },
   "whatIDo": {
     "label": "What I do",
