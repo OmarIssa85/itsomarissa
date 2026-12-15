@@ -16,6 +16,11 @@ Go to **https://app.pagescms.org**, sign in with GitHub, and open the **`itsomar
 You get forms for every section: drag-drop image uploads, add/remove/reorder items, edit text,
 then **Save** — it publishes to your live site automatically. Nothing to install.
 
+### The admin at itsomarissa.com/admin (Sveltia)
+Sign in with a GitHub token (fine-grained, this repo only, Contents: Read and write).
+Everything on the site is a field there: hero title, video, What I do, both scrolling bars,
+projects, services, about, contact and your Calendly link.
+
 ### B) By hand
 All content lives in **`content.json`**. Open it (on GitHub or locally), edit the text between
 the quotes, or add/remove an item by copying a `{ ... }` block. Commit, and the site updates.
@@ -81,7 +86,7 @@ This is the recommended path: free, Git-based, and it auto-publishes every chang
 
 Because it's a Git repo, every version is saved and nothing is ever lost.
 
-- **You edit content:** change `CONTENT` in `index.html`, then:
+- **You edit content by hand:** change `content.json`, then:
   ```bash
   git add index.html
   git commit -m "Update projects"

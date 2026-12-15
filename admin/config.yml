@@ -24,14 +24,28 @@ collections:
             name: hero
             widget: object
             fields:
-              - { name: image, label: Background image (you), widget: image, required: false }
-              - { name: intro, label: "Intro line (e.g. — I am ...)", widget: string }
-              - { name: roles, label: Typed roles (cycles through these), widget: list }
-              - { name: taglineHTML, label: Tagline under the role (HTML allowed), widget: text }
-              - { name: subHTML, label: Intro paragraph (HTML allowed), widget: text }
-              - { name: availability, label: Availability line, widget: string }
-              - { name: primaryCta, label: Primary button text, widget: string }
-              - { name: secondaryCta, label: Secondary button text, widget: string }
+              - { name: title, label: "Big title (e.g. AI FILMS AND ADS FOR BRANDS)", widget: string }
+              - { name: subtitle, label: "Line under the title (e.g. Directed by a human.)", widget: string }
+              - { name: video, label: "Background video (MP4, short loop, under 10 MB)", widget: file, required: false, media_folder: "/videos", public_folder: "/videos" }
+              - { name: image, label: "Background image (shows while the video loads, or if there's no video)", widget: image, required: false }
+              - { name: poster, label: "Video still (shows for a second while the video loads)", widget: image, required: false }
+              - { name: name, label: "Small text bottom left (e.g. Omar Issa · Dubai)", widget: string, required: false }
+              - { name: availability, label: Availability line (bottom right), widget: string, required: false }
+              - { name: intro, label: "(old, not used)", widget: hidden, required: false }
+              - { name: roles, label: "(old, not used)", widget: hidden, required: false }
+              - { name: taglineHTML, label: "(old, not used)", widget: hidden, required: false }
+              - { name: subHTML, label: "(old, not used)", widget: hidden, required: false }
+              - { name: primaryCta, label: "(old, not used)", widget: hidden, required: false }
+              - { name: secondaryCta, label: "(old, not used)", widget: hidden, required: false }
+
+          - label: What I do (short section under the hero)
+            name: whatIDo
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: line, label: Main sentence, widget: text }
+              - { name: audienceLabel, label: Label above the tags, widget: string }
+              - { name: audience, label: "Who I work with (tags)", widget: list }
 
           - label: Navigation links
             name: nav
@@ -41,7 +55,8 @@ collections:
               - { name: href, label: "Link (e.g. #work)", widget: string }
               - { name: cta, label: Show as button, widget: boolean, required: false, default: false }
 
-          - { name: tools, label: Tools strip (scrolling logos), widget: list }
+          - { name: tools, label: "Top scrolling bar (AI tools)", widget: list }
+          - { name: keywords, label: "Second scrolling bar (services keywords)", widget: list }
 
           - label: Projects & Campaigns
             name: projects
@@ -70,7 +85,8 @@ collections:
                 options:
                   - { label: "Landscape (16:9)", value: landscape }
                   - { label: "Portrait / vertical (9:16)", value: portrait }
-              - { name: cover, label: Cover image (thumbnail), widget: image, required: false }
+              - { name: cover, label: "Cover image (leave empty to use the YouTube thumbnail)", widget: image, required: false }
+              - { name: preview, label: "Hover preview clip (optional short MP4, plays when someone hovers the tile)", widget: file, required: false, media_folder: "/videos", public_folder: "/videos" }
               - label: Media in this project
                 name: media
                 widget: list
@@ -117,7 +133,10 @@ collections:
             name: contact
             widget: object
             fields:
+              - { name: calendly, label: "Calendly link (e.g. https://calendly.com/yourname/30min). Powers every Book a call button", widget: string, required: false }
+              - { name: bookText, label: Text under Book a call, widget: string, required: false }
               - { name: email, label: Email, widget: string }
+              - { name: whatsappMessage, label: Pre-filled WhatsApp message, widget: string, required: false }
               - label: Social links (leave blank to hide)
                 name: socials
                 widget: object

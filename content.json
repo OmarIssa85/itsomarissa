@@ -10,14 +10,37 @@
     ],
     "taglineHTML": "Directing worlds into<br><span class=\"accent\">motion</span> &amp; <span class=\"accent\">light</span>.",
     "subHTML": "I craft Films, Campaigns, Video ADs and Imagery powered by Generative AI, from first frame to final grade.",
-    "availability": "Available for new projects · 2026",
+    "availability": "Available for new projects",
     "primaryCta": "View the work",
-    "secondaryCta": "Start a project"
+    "secondaryCta": "Start a project",
+    "title": "AI FILMS AND ADS FOR BRANDS",
+    "subtitle": "Directed by a human.",
+    "video": "videos/hero-sizzle.mp4",
+    "name": "Omar Issa · Dubai",
+    "poster": "images/hero-sizzle-poster.jpg"
+  },
+  "whatIDo": {
+    "label": "What I do",
+    "line": "I make films, ads and images with AI. Brands get the speed of AI, with a director's eye on every frame.",
+    "audienceLabel": "Who I work with",
+    "audience": [
+      "Brands",
+      "Agencies",
+      "Real Estate",
+      "Food & Beverage",
+      "Beauty & Fashion",
+      "Automotive",
+      "Government"
+    ]
   },
   "nav": [
     {
       "label": "Work",
       "href": "#work"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
     },
     {
       "label": "Services",
@@ -26,11 +49,6 @@
     {
       "label": "About",
       "href": "#about"
-    },
-    {
-      "label": "Let's talk",
-      "href": "#contact",
-      "cta": true
     }
   ],
   "tools": [
@@ -47,9 +65,20 @@
     "CapCut",
     "Adobe Creative Suite"
   ],
+  "keywords": [
+    "AI Brand Ads",
+    "AI Brand Films",
+    "Campaigns",
+    "Creative Direction",
+    "Consultation",
+    "Workshops",
+    "AI Video Production",
+    "Training",
+    "Image & Art Direction"
+  ],
   "projects": [
     {
-      "title": "Jetour T2 Spec AD",
+      "title": "Jetour T2 Spec",
       "caption": "Digital Media · Automotive Industry · Video Generation",
       "category": "video",
       "span": "c-12",
@@ -64,7 +93,7 @@
       ]
     },
     {
-      "title": "FRIO Sparkling Water Spec AD",
+      "title": "FRIO Sparkling Water Spec",
       "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -79,7 +108,7 @@
       ]
     },
     {
-      "title": "Emirates Airlines Spec AD",
+      "title": "Emirates Airlines Spec",
       "caption": "Digital · Aviation industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -129,7 +158,7 @@
       ]
     },
     {
-      "title": "Barakat Socials Spec AD",
+      "title": "Barakat Socials Spec",
       "caption": "Social Media · F&B Industry · Image Generation",
       "category": "image",
       "span": "c-4",
@@ -166,7 +195,7 @@
       ]
     },
     {
-      "title": "On Running Shoes Spec AD",
+      "title": "On Running Shoes Spec",
       "caption": "Digital Media · Fashion Industry · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -181,7 +210,7 @@
       ]
     },
     {
-      "title": "Hoover Ad",
+      "title": "Hoover",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -196,7 +225,7 @@
       ]
     },
     {
-      "title": "Ferarri Spec AD",
+      "title": "Ferrari Spec",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -211,7 +240,7 @@
       ]
     },
     {
-      "title": "XXL Drink AI Social AD",
+      "title": "XXL Drink AI Social",
       "caption": "Social Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -226,7 +255,7 @@
       ]
     },
     {
-      "title": "Adidas Padel Racket Spec AD",
+      "title": "Adidas Padel Racket Spec",
       "caption": "Social Media · Fitness Industry · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -241,7 +270,7 @@
       ]
     },
     {
-      "title": "ISSA Perfume Social AD",
+      "title": "ISSA Perfume Social",
       "caption": "World Building · Product · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -256,7 +285,7 @@
       ]
     },
     {
-      "title": "SquatWolf Spec AD",
+      "title": "SquatWolf Spec",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -271,7 +300,7 @@
       ]
     },
     {
-      "title": "Jetour T2 UAE Commercial Ad",
+      "title": "Jetour T2 UAE Commercial",
       "caption": "Cinematic · Product · Video Generation",
       "category": "video",
       "span": "c-6",
@@ -329,7 +358,7 @@
       ]
     },
     {
-      "title": "Louis Vuitton Spec AD",
+      "title": "Louis Vuitton Spec",
       "caption": "Social Media · Fashion Industry · Image Generation",
       "category": "image",
       "span": "c-4",
@@ -354,7 +383,7 @@
       ]
     },
     {
-      "title": "Barakat Bites Spec AD",
+      "title": "Barakat Bites Spec",
       "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
       "span": "c-12",
@@ -452,7 +481,7 @@
       ]
     },
     {
-      "title": "Ajmal Perfume Spec AD",
+      "title": "Ajmal Perfume Spec",
       "caption": "Product · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -490,7 +519,7 @@
       ]
     },
     {
-      "title": "Corvette Social Spec AD",
+      "title": "Corvette Social Spec",
       "caption": "Product · Video Generation",
       "category": "video",
       "span": "c-4",
@@ -613,13 +642,16 @@
       "linkedin": "https://www.linkedin.com/in/itsomarissa/",
       "behance": "",
       "whatsapp": "+971544861515"
-    }
+    },
+    "calendly": "",
+    "bookText": "Pick a time that suits you. A short call, free.",
+    "whatsappMessage": "Hi Omar, I'd like to talk about a project."
   },
   "sections": {
     "work": {
-      "eyebrow": "Selected Work",
-      "titleHTML": "Projects &amp; Campaigns",
-      "desc": "Albums of campaigns, video, and image work, click any project to open its gallery. Use the tabs to filter."
+      "eyebrow": "Selected work",
+      "titleHTML": "Projects",
+      "desc": "Films, ads and image campaigns. Click any project to watch it or open the gallery."
     },
     "services": {
       "eyebrow": "Services",
@@ -634,7 +666,7 @@
     "contact": {
       "eyebrow": "Contact",
       "titleHTML": "Let's make something worth watching.",
-      "desc": "Tell me about your project, a campaign, a film, a single hero image. I reply within a couple of days."
+      "desc": "Tell me about your project, a campaign, a film or a single hero image. Book a call, or message me directly."
     }
   },
   "footerLeft": "© 2026 itsomarissa, AI Creative",

@@ -28,6 +28,19 @@ content:
         label: Hero (top of page)
         type: object
         fields:
+          - name: title
+            label: Big title
+            type: string
+          - name: subtitle
+            label: Line under the title
+            type: string
+          - name: video
+            label: Background video (MP4)
+            type: file
+            media: videos
+          - name: name
+            label: Small text bottom left
+            type: string
           - name: image
             label: Background image (you)
             type: image
@@ -70,10 +83,33 @@ content:
             label: Show as button
             type: boolean
 
+      - name: keywords
+        label: Second scrolling bar (services keywords)
+        type: string
+        list: true
+
       - name: tools
         label: Tools strip (scrolling logos)
         type: string
         list: true
+
+      - name: whatIDo
+        label: What I do
+        type: object
+        fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: line
+            label: Main sentence
+            type: text
+          - name: audienceLabel
+            label: Label above the tags
+            type: string
+          - name: audience
+            label: Who I work with (tags)
+            type: string
+            list: true
 
       - name: projects
         label: Projects & Campaigns
@@ -200,6 +236,9 @@ content:
         label: Contact
         type: object
         fields:
+          - name: calendly
+            label: Calendly link (powers every Book a call button)
+            type: string
           - name: email
             label: Email
             type: string
