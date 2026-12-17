@@ -1,24 +1,20 @@
 {
   "brand": "itsomarissa",
   "hero": {
-    "image": "images/hero-power.jpg",
-    "intro": "I am Omar Issa",
-    "roles": [
-      "AI Creative",
-      "Director",
-      "Visual Artist"
-    ],
-    "taglineHTML": "Directing worlds into<br><span class=\"accent\">motion</span> &amp; <span class=\"accent\">light</span>.",
-    "subHTML": "I craft Films, Campaigns, Video ADs and Imagery powered by Generative AI, from first frame to final grade.",
-    "availability": "Available for new projects",
-    "primaryCta": "View the work",
-    "secondaryCta": "Start a project",
     "title": "AI FILMS AND ADS FOR BRANDS",
     "subtitle": "Directed by a human.",
     "video": "videos/hero-sizzle.mp4",
-    "name": "Omar Issa · Dubai",
+    "image": "images/hero-power.jpg",
+    "videoMobile": "videos/hero-sizzle-mobile.mp4",
     "poster": "images/hero-sizzle-poster.jpg",
-    "videoMobile": "videos/hero-sizzle-mobile.mp4"
+    "name": "Omar Issa · Dubai",
+    "availability": "Available for new projects",
+    "intro": "I am Omar Issa",
+    "roles": "AI Creative",
+    "taglineHTML": "Directing worlds into<br><span class=\"accent\">motion</span> &amp; <span class=\"accent\">light</span>.",
+    "subHTML": "I craft Films, Campaigns, Video ADs and Imagery powered by Generative AI, from first frame to final grade.",
+    "primaryCta": "View the work",
+    "secondaryCta": "Start a project"
   },
   "whatIDo": {
     "label": "What I do",
@@ -453,7 +449,10 @@
     "cta": "Work with me"
   },
   "contact": {
+    "calendly": "https://calendly.com/itsomarissa/ai-content-discovery-call",
+    "bookText": "Pick a time that suits you. A short call, free.",
     "email": "omar@itsomarissa.com",
+    "whatsappMessage": "Hi Omar, I'd like to talk about a project.",
     "socials": {
       "instagram": "https://instagram.com/itsomarissa",
       "tiktok": "",
@@ -461,10 +460,7 @@
       "linkedin": "https://www.linkedin.com/in/itsomarissa/",
       "behance": "",
       "whatsapp": "+971544861515"
-    },
-    "calendly": "https://calendly.com/itsomarissa/ai-content-discovery-call",
-    "bookText": "Pick a time that suits you. A short call, free.",
-    "whatsappMessage": "Hi Omar, I'd like to talk about a project."
+    }
   },
   "sections": {
     "work": {
