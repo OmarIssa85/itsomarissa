@@ -79,10 +79,55 @@
   ],
   "projects": [
     {
+      "title": "Loop Earplugs Spec",
+      "caption": "The Door Policy · Lifestyle · Video Generation",
+      "category": "video",
+      "span": "c-12",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/1EloCz0vcYo"
+        }
+      ]
+    },
+    {
+      "title": "Dior Addict Perfume",
+      "caption": "Digital Media · Beauty Industry · Video Generation",
+      "category": "video",
+      "span": "c-8",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/HS1-fXY8Gro"
+        }
+      ]
+    },
+    {
+      "title": "AARAYA Ramadan",
+      "caption": "Iftar Starts Here · F&B Industry · Video Generation",
+      "category": "video",
+      "span": "c-4",
+      "orientation": "portrait",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtube.com/shorts/DbEv9EVeSTE"
+        }
+      ]
+    },
+    {
       "title": "Jetour T2 Spec",
       "caption": "Digital Media · Automotive Industry · Video Generation",
       "category": "video",
-      "span": "c-12",
+      "span": "c-6",
       "orientation": "landscape",
       "cover": "/images/Jetour_T2_YouTube_thumbnail.jpg",
       "media": [
@@ -90,6 +135,21 @@
           "image": "",
           "video": "",
           "embed": "https://www.youtube.com/watch?v=QL6i6RL9WmM"
+        }
+      ]
+    },
+    {
+      "title": "Just One Hour",
+      "caption": "AI Short Film · Comedy · Video Generation",
+      "category": "video",
+      "span": "c-6",
+      "orientation": "landscape",
+      "cover": "",
+      "media": [
+        {
+          "image": "",
+          "video": "",
+          "embed": "https://youtu.be/kyL4uvT1mh4"
         }
       ]
     },
@@ -282,143 +342,6 @@
       ]
     },
     {
-      "title": "Joe & The Juice Spec Socials",
-      "caption": "Social Media · F&B Industry · Image Generation",
-      "category": "image",
-      "span": "c-4",
-      "orientation": "portrait",
-      "cover": "/images/joe-juice-1.jpg",
-      "media": [],
-      "gallery": [
-        "/images/joe-juice-1.jpg",
-        "/images/joe-juice-2.jpg",
-        "/images/joe-juice-3.jpg",
-        "/images/joe-juice-4.jpg",
-        "/images/joe-juice-5.jpg",
-        "/images/celcius-6.jpg"
-      ]
-    },
-    {
-      "title": "Louis Vuitton Spec",
-      "caption": "Social Media · Fashion Industry · Image Generation",
-      "category": "image",
-      "span": "c-4",
-      "orientation": "portrait",
-      "cover": "/images/louis-vuitton-1.jpg",
-      "media": [],
-      "gallery": [
-        "/images/louis-vuitton-2.jpg",
-        "/images/louis-vuitton-3.jpg",
-        "/images/louis-vuitton-4.jpg",
-        "/images/louis-vuitton-5.jpg",
-        "/images/louis-vuitton-6.jpg",
-        "/images/louis-vuitton-1.jpg",
-        "/images/louis-vuitton-7.jpg",
-        "/images/louis-vuitton-8.jpg",
-        "/images/louis-vuitton-9.jpg",
-        "/images/louis-vuitton-10.jpg",
-        "/images/louis-vuitton-11.jpg",
-        "/images/louis-vuitton-12.jpg",
-        "/images/louis-vuitton-13.jpg",
-        "/images/louis-vuitton-14.jpg"
-      ]
-    },
-    {
-      "title": "Barakat Bites Spec",
-      "caption": "Digital Media · F&B Industry · Video Generation",
-      "category": "video",
-      "span": "c-8",
-      "orientation": "landscape",
-      "cover": "",
-      "media": [
-        {
-          "image": "",
-          "video": "",
-          "embed": "https://youtu.be/hlr7XjG__WI"
-        }
-      ]
-    },
-    {
-      "title": "One Sky | AI Music Film",
-      "caption": "AI Music Film · Video Generation",
-      "category": "video",
-      "span": "c-12",
-      "orientation": "landscape",
-      "cover": "/images/hf_20260803_160357_6bb2a710-497c-490c-bb24-c081365cb999.png",
-      "media": [
-        {
-          "image": "",
-          "video": "",
-          "embed": "https://youtu.be/5d6hXWjI3eE"
-        }
-      ]
-    },
-    {
-      "title": "Dior Addict Perfume",
-      "caption": "Digital Media · Beauty Industry · Video Generation",
-      "category": "video",
-      "span": "c-8",
-      "orientation": "landscape",
-      "cover": "",
-      "media": [
-        {
-          "image": "",
-          "video": "",
-          "embed": "https://youtu.be/HS1-fXY8Gro"
-        }
-      ]
-    },
-    {
-      "title": "Fashion Dresses",
-      "caption": "Social Media · Fashion Industry · Image Generation",
-      "category": "image",
-      "span": "c-4",
-      "orientation": "portrait",
-      "cover": "/images/fashion-dresses-1.jpg",
-      "media": [],
-      "gallery": [
-        "/images/fashion-dresses-2.jpg",
-        "/images/fashion-dresses-1.jpg",
-        "/images/fashion-dresses-3.jpg",
-        "/images/fashion-dresses-4.jpg",
-        "/images/fashion-dresses-5.jpg",
-        "/images/fashion-dresses-6.jpg",
-        "/images/fashion-dresses-7.jpg",
-        "/images/fashion-dresses-8.jpg",
-        "/images/fashion-dresses-9.jpg",
-        "/images/fashion-dresses-10.jpg",
-        "/images/fashion-dresses-11.jpg",
-        "/images/fashion-dresses-12.jpg",
-        "/images/fashion-dresses-13.jpg",
-        "/images/fashion-dresses-14.jpg",
-        "/images/fashion-dresses-15.jpg",
-        "/images/fashion-dresses-16.jpg"
-      ]
-    },
-    {
-      "title": "Fashion Socials",
-      "caption": "Social Media · Fashion Industry · Image Generation",
-      "category": "image",
-      "span": "c-4",
-      "orientation": "portrait",
-      "cover": "/images/freepik_ugc-style-vacationdiary-c_2772629884 copy.jpg",
-      "media": [],
-      "gallery": [
-        "/images/freepik_commercial-movement-hero-_2772628782 copy.jpg",
-        "/images/freepik_goldenhour-mediterranean-_2771278637 copy.jpg",
-        "/images/freepik_lifestyle-3-photorealisti_2772338076 copy.jpg",
-        "/images/freepik_lifestyle-cliffside-coast_2772624281 copy.jpg",
-        "/images/freepik_lifestyle-lush-tropical-g_2772624751 copy.jpg",
-        "/images/freepik_lifestyle-moroccan-riad-c_2772623880 copy.jpg",
-        "/images/freepik_motion-editorial-model-wa_2772640834 copy.jpg",
-        "/images/freepik_threequarter-intimate-edi_2772639530 copy.jpg",
-        "/images/freepik_ugc-style-2-photorealisti_2772344536 copy.jpg",
-        "/images/freepik_ugc-style-3-photorealisti_2772344904 copy.jpg",
-        "/images/freepik_ugc-style-5-photorealisti_2772345464 copy.jpg",
-        "/images/freepik_ugc-style-market-morning-_2772630705 copy.jpg"
-      ]
-    },
-    {
       "title": "Celcius Socials",
       "caption": "Social Media · F&B Industry · Image Generation",
       "category": "image",
@@ -442,17 +365,17 @@
       ]
     },
     {
-      "title": "Corvette Social Spec",
-      "caption": "Product · Video Generation",
+      "title": "Barakat Bites Spec",
+      "caption": "Digital Media · F&B Industry · Video Generation",
       "category": "video",
-      "span": "c-4",
-      "orientation": "portrait",
+      "span": "c-12",
+      "orientation": "landscape",
       "cover": "",
       "media": [
         {
           "image": "",
           "video": "",
-          "embed": "https://youtube.com/shorts/QgyBU3KtE0M"
+          "embed": "https://youtu.be/hlr7XjG__WI"
         }
       ]
     }
