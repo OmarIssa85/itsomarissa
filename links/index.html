@@ -52,6 +52,8 @@
   .btn.primary small{color:#0b3d38}
   .btn.primary:hover{background:var(--teal-2);border-color:var(--teal-2)}
   .arrow{opacity:.5;font-size:18px}
+  .met{display:inline-block;margin-top:16px;padding:8px 14px;border-radius:999px;background:rgba(20,184,166,.12);border:1px solid rgba(20,184,166,.35);color:var(--teal-2);font-size:13px;font-weight:600}
+  .met[hidden]{display:none}
   footer{margin-top:36px;color:var(--muted);font-size:12px}
 </style>
 </head>
@@ -61,6 +63,7 @@
   <h1>Omar Issa</h1>
   <p class="role">AI Creative Director</p>
   <p class="bio">AI films and ads for brands. Based in Dubai.</p>
+  <p class="met" id="met" hidden></p>
 
   <nav class="links">
     <button class="btn" id="save" type="button">
@@ -92,20 +95,52 @@
   <footer>© Omar Issa · Dubai, UAE</footer>
 </main>
 <script>
+  // Event codes: the QR for each event adds ?m=CODE to the link.
+  var EVENTS = {
+    '1bfs': '1 Billion Followers Summit'
+  };
+  var params = new URLSearchParams(location.search);
+  var code = (params.get('m') || '').toLowerCase();
+  var event = EVENTS[code] || '';
+  if (event) {
+    var met = document.getElementById('met');
+    met.textContent = 'Great meeting you at ' + event;
+    met.hidden = false;
+  }
+  function esc(v){ return v.replace(/\\/g,'\\\\').replace(/,/g,'\\,').replace(/;/g,'\\;'); }
+  var photoLine = '';
+  fetch('omar.jpg').then(function (r) { return r.blob(); }).then(function (b) {
+    var fr = new FileReader();
+    fr.onload = function () {
+      var b64 = String(fr.result).split(',')[1] || '';
+      var line = 'PHOTO;ENCODING=b;TYPE=JPEG:' + b64, out = line.slice(0, 75);
+      for (var i = 75; i < line.length; i += 74) out += '\r\n ' + line.slice(i, i + 74);
+      photoLine = out;
+    };
+    fr.readAsDataURL(b);
+  }).catch(function () {});
   document.getElementById('save').addEventListener('click', function () {
-    var vcf = [
+    var d = new Date();
+    var when = d.toLocaleString('en-GB', {month: 'long', year: 'numeric'});
+    var lines = [
       'BEGIN:VCARD','VERSION:3.0',
       'N:Issa;Omar;;;','FN:Omar Issa',
       'TITLE:AI Creative Director',
       'TEL;TYPE=CELL:+971544861515',
       'EMAIL;TYPE=INTERNET:itsomarissa@gmail.com',
       'URL:https://itsomarissa.com',
-      'PHOTO;VALUE=URI:https://www.itsomarissa.com/links/omar.jpg',
       'X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/itsomarissa',
-      'ADR;TYPE=WORK:;;;Dubai;;;United Arab Emirates',
-      'END:VCARD'
-    ].join('\r\n');
-    var blob = new Blob([vcf], {type: 'text/vcard'});
+      'ADR;TYPE=WORK:;;;Dubai;;;United Arab Emirates'
+    ];
+    if (event) {
+      lines.push('ORG:' + esc('Met at ' + event));
+      lines.push('NOTE:' + esc('AI Creative Director. Met at ' + event + ', ' + when + '.'));
+    } else {
+      lines.push('NOTE:' + esc('AI Creative Director. Saved ' + when + '.'));
+    }
+    if (photoLine) lines.push(photoLine);
+    lines.push('END:VCARD');
+    var blob = new Blob([lines.join('\r\n')], {type: 'text/vcard'});
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = 'Omar-Issa.vcf';
