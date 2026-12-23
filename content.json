@@ -44,6 +44,10 @@
       "href": "#services"
     },
     {
+      "label": "Pricing",
+      "href": "#pricing"
+    },
+    {
       "label": "About",
       "href": "#about"
     }
@@ -485,5 +489,46 @@
     }
   },
   "footerLeft": "© 2026 itsomarissa, AI Creative",
-  "footerMid": "Designed in the studio, generated with intent."
+  "footerMid": "Designed in the studio, generated with intent.",
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Pricing",
+    "desc": "Clear starting prices. The exact price depends on what you need.",
+    "items": [
+      {
+        "name": "15-30 second social ad",
+        "price": "$630 to $1,850",
+        "note": ""
+      },
+      {
+        "name": "UGC style ad",
+        "price": "$300 to $700",
+        "note": "Price includes paid ads license"
+      },
+      {
+        "name": "Real estate listing video",
+        "price": "$310 to $570",
+        "note": ""
+      },
+      {
+        "name": "1 minute promo video",
+        "price": "$1,350 to $3,600",
+        "note": ""
+      },
+      {
+        "name": "AI training and consulting",
+        "price": "From $800 per day",
+        "note": ""
+      }
+    ],
+    "includes": "Prices include two rounds of changes and use on your own social pages and website.",
+    "quoteText": "Need a campaign, brand film or animation?",
+    "quoteButton": "Get a quote",
+    "extrasLabel": "Extra costs",
+    "extras": [
+      "Paid ad use beyond 30 days, or in more than one country",
+      "Extra rounds of changes",
+      "Rush jobs"
+    ]
+  }
 }

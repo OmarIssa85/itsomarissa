@@ -339,6 +339,52 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
   </div>
 </section>
 
+<!-- ===================== PRICING ===================== -->
+<style>
+.pricing{padding:clamp(60px,9vw,130px) 0}
+.plist{border-top:1px solid var(--line2)}
+.prow{position:relative;display:grid;grid-template-columns:1fr auto;gap:12px 30px;align-items:center;padding:clamp(20px,2.6vw,30px) 0;border-bottom:1px solid var(--line2);isolation:isolate}
+.prow::before{content:"";position:absolute;inset:0 calc(var(--gut) * -1);z-index:-1;background:linear-gradient(90deg,rgba(126,203,212,.1),rgba(126,203,212,.02));transform:scaleY(0);transform-origin:bottom;transition:transform .6s var(--ease2)}
+.prow:hover::before{transform:none}
+.prow h3{margin:0;font-size:clamp(1.25rem,2.4vw,2rem);font-weight:600;letter-spacing:-.025em;line-height:1.15;transition:transform .6s var(--ease)}
+.prow:hover h3{transform:translateX(10px)}
+.prow .pn{display:block;margin-top:6px;font-size:.85rem;color:var(--ink3)}
+.prow .pp{font-size:clamp(1.2rem,2.4vw,2rem);font-weight:700;letter-spacing:-.03em;color:var(--teal);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.prow .pp small{display:block;font-size:.75rem;font-weight:500;letter-spacing:0;color:var(--ink3);margin-bottom:2px}
+@media (max-width:640px){.prow{grid-template-columns:1fr}.prow .pp{text-align:left}}
+.pfoot{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;margin-top:clamp(28px,4vw,44px)}
+@media (max-width:860px){.pfoot{grid-template-columns:1fr}}
+.pbox{border:1px solid var(--line2);border-radius:var(--r);padding:clamp(22px,3vw,32px);background:rgba(255,255,255,.02)}
+.pbox.inc{background:rgba(126,203,212,.07);border-color:rgba(126,203,212,.35);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.pbox .ck{display:flex;gap:12px;align-items:flex-start;font-size:1.05rem;line-height:1.5;margin:0}
+.pbox .ck svg{flex:none;width:22px;height:22px;color:var(--teal);margin-top:2px}
+.pbox h4{margin:0 0 14px;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.pbox ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pbox li{display:flex;gap:10px;color:var(--ink2);font-size:.95rem}
+.pbox li::before{content:"+";color:var(--teal);font-weight:700}
+.pquote{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.pquote p{margin:0;font-weight:500;flex:1 1 220px}
+</style>
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv" id="pricingLabel">Pricing</p>
+        <h2 class="words" id="pricingTitle">Pricing</h2>
+      </div>
+      <p class="rv" id="pricingDesc"></p>
+    </div>
+    <div class="plist" id="plist"></div>
+    <div class="pfoot">
+      <div class="pbox inc rv">
+        <p class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span id="pIncl"></span></p>
+        <div class="pquote"><p id="pQuote"></p><a class="btn btn-teal" href="#contact" data-book data-mag id="pQuoteBtn">Get a quote</a></div>
+      </div>
+      <div class="pbox rv"><h4 id="pExtrasLabel">Extra costs</h4><ul id="pExtras"></ul></div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== ABOUT ===================== -->
 <style>
 .about{padding:clamp(60px,9vw,130px) 0}
@@ -784,6 +830,26 @@ function run(C){
       '<a class="go" href="#contact" data-book aria-label="Book a call about '+esc(s.title)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>';
   }).join("");
 
+  /* ---------- pricing ---------- */
+  var PR=C.pricing||{};
+  if(!PR.items||!PR.items.length){var ps=$("pricing");if(ps)ps.style.display="none"}
+  else{
+    if(PR.eyebrow)$("pricingLabel").textContent=PR.eyebrow;
+    if(PR.title)$("pricingTitle").textContent=PR.title;
+    $("pricingDesc").textContent=PR.desc||"";
+    $("plist").innerHTML=PR.items.map(function(x){
+      var pr=String(x.price||""),pre="";
+      var m=pr.match(/^(from)\s+(.*)$/i);if(m){pre=m[1];pr=m[2]}
+      return '<div class="prow rv"><div><h3>'+esc(x.name)+'</h3>'+(x.note?'<span class="pn">'+esc(x.note)+'</span>':'')+'</div>'+
+        '<div class="pp">'+(pre?'<small>'+esc(pre.charAt(0).toUpperCase()+pre.slice(1))+'</small>':'')+esc(pr)+'</div></div>';
+    }).join("");
+    $("pIncl").textContent=PR.includes||"";
+    $("pQuote").textContent=PR.quoteText||"";
+    if(PR.quoteButton)$("pQuoteBtn").textContent=PR.quoteButton;
+    if(PR.extrasLabel)$("pExtrasLabel").textContent=PR.extrasLabel;
+    $("pExtras").innerHTML=(PR.extras||[]).map(function(x){return "<li>"+esc(x)+"</li>"}).join("");
+  }
+
   /* ---------- about ---------- */
   var A=C.about||{};
   if(A.portrait)$("portrait").innerHTML='<img src="'+esc(A.portrait)+'" alt="Omar Issa" loading="lazy" id="pImg">';
@@ -895,7 +961,7 @@ function onScroll(){
   var pi=document.getElementById("pImg");
   if(pi&&!reduce){var r=pi.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){var k=(r.top+r.height/2-innerHeight/2)/innerHeight;pi.style.transform="translateY("+(k*-40)+"px)"}}
   /* active link */
-  var ids=["work","contact","services","about"],cur="";
+  var ids=["work","contact","services","pricing","about"],cur="";
   ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<innerHeight*.4)cur=id});
   document.querySelectorAll("#links a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)});
 }

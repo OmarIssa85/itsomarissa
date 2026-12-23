@@ -114,6 +114,26 @@ collections:
               - { name: desc, label: Description, widget: text }
               - { name: points, label: Bullet points, widget: list }
 
+          - label: Pricing
+            name: pricing
+            widget: object
+            fields:
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: desc, label: Short line next to the title, widget: string, required: false }
+              - label: Prices
+                name: items
+                widget: list
+                fields:
+                  - { name: name, label: "What it is (e.g. UGC style ad)", widget: string }
+                  - { name: price, label: "Price (e.g. $300 to $700, or From $800 per day)", widget: string }
+                  - { name: note, label: Small note under it (optional), widget: string, required: false }
+              - { name: includes, label: What every price includes, widget: text }
+              - { name: quoteText, label: Get a quote line, widget: string }
+              - { name: quoteButton, label: Button text, widget: string }
+              - { name: extrasLabel, label: Extras title, widget: string }
+              - { name: extras, label: Things that cost extra, widget: list }
+
           - label: About
             name: about
             widget: object
