@@ -534,6 +534,8 @@
       "Paid ad use beyond 30 days, or in more than one country",
       "Extra rounds of changes",
       "Rush jobs"
-    ]
+    ],
+    "discountTag": "10% off",
+    "discount": "Monthly retainers get 10% off. Minimum 3 months."
   }
 }

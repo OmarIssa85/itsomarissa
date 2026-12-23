@@ -363,6 +363,9 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
 .pbox ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .pbox li{display:flex;gap:10px;color:var(--ink2);font-size:.95rem}
 .pbox li::before{content:"+";color:var(--teal);font-weight:700}
+.pdisc{display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;margin:0;font-size:1.05rem;padding-top:20px;border-top:1px solid rgba(126,203,212,.2)}
+.pdisc[hidden]{display:none}
+.ptag{padding:5px 12px;border-radius:999px;background:var(--teal);color:var(--on);font-weight:700;font-size:.82rem;letter-spacing:.02em;white-space:nowrap}
 .pquote{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .pquote p{margin:0;font-weight:500;flex:1 1 220px}
 </style>
@@ -379,6 +382,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:300;pointer-events:none
     <div class="pfoot">
       <div class="pbox inc rv">
         <p class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span id="pIncl"></span></p>
+        <p class="pdisc" id="pDisc" hidden><span class="ptag" id="pDiscTag"></span><span id="pDiscText"></span></p>
         <div class="pquote"><p id="pQuote"></p><a class="btn btn-teal" href="#contact" data-book data-mag id="pQuoteBtn">Get a quote</a></div>
       </div>
       <div class="pbox rv"><h4 id="pExtrasLabel">Extra costs</h4><ul id="pExtras"></ul></div>
@@ -846,6 +850,7 @@ function run(C){
         (x.priceAed?'<span class="aed">'+esc(String(x.priceAed).replace(/^from\s+/i,""))+'</span>':'')+'</div></div>';
     }).join("");
     $("pIncl").textContent=PR.includes||"";
+    if(PR.discount){$("pDisc").hidden=false;$("pDiscText").textContent=PR.discount;var dt=$("pDiscTag");if(PR.discountTag)dt.textContent=PR.discountTag;else dt.remove()}
     $("pQuote").textContent=PR.quoteText||"";
     if(PR.quoteButton)$("pQuoteBtn").textContent=PR.quoteButton;
     if(PR.extrasLabel)$("pExtrasLabel").textContent=PR.extrasLabel;

@@ -130,6 +130,8 @@ collections:
                   - { name: priceAed, label: "Price in AED (e.g. AED 1,110 to 2,580)", widget: string, required: false }
                   - { name: note, label: Small note under it (optional), widget: string, required: false }
               - { name: includes, label: What every price includes, widget: text }
+              - { name: discountTag, label: "Discount tag (e.g. 10% off)", widget: string, required: false }
+              - { name: discount, label: "Discount line (leave empty to hide)", widget: string, required: false }
               - { name: quoteText, label: Get a quote line, widget: string }
               - { name: quoteButton, label: Button text, widget: string }
               - { name: extrasLabel, label: Extras title, widget: string }
