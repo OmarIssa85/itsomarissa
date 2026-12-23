@@ -498,27 +498,32 @@
       {
         "name": "15-30 second social ad",
         "price": "$630 to $1,850",
-        "note": ""
+        "note": "",
+        "priceAed": "AED 2,320 to 6,800"
       },
       {
         "name": "UGC style ad",
         "price": "$300 to $700",
-        "note": "Price includes paid ads license"
+        "note": "Price includes paid ads license",
+        "priceAed": "AED 1,110 to 2,580"
       },
       {
         "name": "Real estate listing video",
         "price": "$310 to $570",
-        "note": ""
+        "note": "",
+        "priceAed": "AED 1,140 to 2,100"
       },
       {
         "name": "1 minute promo video",
         "price": "$1,350 to $3,600",
-        "note": ""
+        "note": "",
+        "priceAed": "AED 4,960 to 13,230"
       },
       {
         "name": "AI training and consulting",
         "price": "From $800 per day",
-        "note": ""
+        "note": "",
+        "priceAed": "From AED 2,940 per day"
       }
     ],
     "includes": "Prices include two rounds of changes and use on your own social pages and website.",

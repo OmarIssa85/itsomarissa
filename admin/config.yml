@@ -127,6 +127,7 @@ collections:
                 fields:
                   - { name: name, label: "What it is (e.g. UGC style ad)", widget: string }
                   - { name: price, label: "Price (e.g. $300 to $700, or From $800 per day)", widget: string }
+                  - { name: priceAed, label: "Price in AED (e.g. AED 1,110 to 2,580)", widget: string, required: false }
                   - { name: note, label: Small note under it (optional), widget: string, required: false }
               - { name: includes, label: What every price includes, widget: text }
               - { name: quoteText, label: Get a quote line, widget: string }
